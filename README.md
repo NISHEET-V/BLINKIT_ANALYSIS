@@ -29,4 +29,4 @@ Repository Contents
 
 Context & Acknowledgment:
 
-    This dataset was originally provided as part of a recruitment / wild card challenge by [College/Society Name]. The analysis, data cleaning, and business recommendations presented here are my original work.
+    This dataset was originally provided as part of a recruitment challenge. The analysis, data cleaning, and business recommendations presented here are my original work.
