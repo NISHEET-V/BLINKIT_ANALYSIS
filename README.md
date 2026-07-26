@@ -25,4 +25,8 @@ Tech Stack & Libraries
 
 Repository Contents
         
-        Data_Analysis.ipynb — Full Jupyter notebook containing dataset cleaning, visual analysis, and inline business recommendations.
+    Data_Analysis.ipynb — Full Jupyter notebook containing dataset cleaning, visual analysis, and inline business recommendations.
+
+Context & Acknowledgment:
+
+    This dataset was originally provided as part of a recruitment / wild card challenge by [College/Society Name]. The analysis, data cleaning, and business recommendations presented here are my original work.
